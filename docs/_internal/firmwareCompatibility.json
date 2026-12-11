@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T13:18:18.421Z",
+  "generatedAt": "2026-12-11T08:56:41.835Z",
   "error": null,
   "firmware": {
     "version": "23.6.0",
     "sourceUrl": "https://yls8.mtheall.com/ninupdates/reports.php"
   },
   "atmosphere": {
-    "tag": "1.12.2",
-    "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.2",
-    "publishedAt": "2026-11-11T00:09:15Z",
-    "supportedFirmware": "23.5.0"
+    "tag": "1.12.3",
+    "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.3",
+    "publishedAt": "2026-12-11T02:54:15Z",
+    "supportedFirmware": "23.6.0"
   },
   "hekate": {
     "tag": "v6.5.5",
